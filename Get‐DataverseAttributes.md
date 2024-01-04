@@ -1,0 +1,1 @@
+Returns all the attribute metadata of a given entity in Dataverse.
